@@ -18,20 +18,18 @@
 * Logged-in users can update any past inspection for an address that belongs to their organization.
 * Logged-in users can delete any past inspection for an address that belongs to their organization.
 
-## 3. Address Types (CRUD)
-* Logged-in users can create an address type and questions/answers for their organization.
-* Logged-in users can view all address types for their organization.
-* Logged-in users can update address types and questions/answers for their organization.
-* Logged-in users can delete address types and questions/answers for their organization.
-
-## 4. Address Plans/Photos (CRD)
+## 3. Address Plans/Photos (CRD)
 * Logged-in users can create/upload plans/photos for addresses that belong to their organization.
 * Logged-in users can read all plans/photos for addresses that belong to their organization.
 * Logged-in users can delete plans/photos for addresses that belong to their organization.
 
+# 4. Address Search Bar 
+* Logged-in users are able to search for addresses and view a list of addresses that match their search.
+
 # Bonus Features
 ## 5. Google Maps API Integrations (Read)
-* Logged-in users can view the API street view and overhead satellite map when viewing addresses.
+* Logged-in users can view the overhead satellite map and google street view when viewing addresses.
+* Addresses are validated with Google API Address Validation prior to submission to the database.
 
 ## 6. AWS Photo Upload (CRD)
 * Logged-in users can upload photos/plans for addresses that belong to their organization via AWS.
