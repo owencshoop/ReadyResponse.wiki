@@ -18,13 +18,15 @@
 * Logged-in users can update any past inspection for an address.
 * Logged-in users can delete any past inspection for an address.
 
-## 3. Address Plans/Photos (CRD)
-* Logged-in users can create/upload plans/photos for addresses.
-* Logged-in users can read all plans/photos for addresses.
-* Logged-in users can delete plans/photos for addresses.
+## 3. Address Plans/Images (CRD)
+* Logged-in users can create/upload plans/images for addresses.
+* Logged-in users can read all plans/images for addresses.
+* Logged-in users can delete plans/images for addresses.
 
-# 4. Address Search Bar 
-* Logged-in users are able to search for addresses and view a list of addresses that match their search.
+# 4. Inspection Images (CRD)
+* Logged-in users can create/upload images for failed inspection questions.
+* Logged-in users can view images for failed inspection questions.
+* Logged-in users can remove images for failed inspection questions by editing the inspection and changing the response to 'PASS'.
 
 # Bonus Features
 ## 5. Google Maps API Integrations (Read)
