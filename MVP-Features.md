@@ -3,8 +3,8 @@
 ## New account creation, login, log out, and guest/demo log in
 * Users can sign up, log in, and log out.
 * Users can use a demo log-in to try the site.
-* Users can only access splash/login/sign up when not logged in
-* Upon login User will be redirected to their dashboard
+* Users can only access splash/login/sign up when not logged in.
+* Upon login User will be redirected to the home page.
 
 ## 1. Addresses (CRUD)
 * Logged-in users can create addresses.
