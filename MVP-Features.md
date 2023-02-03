@@ -29,11 +29,14 @@
 * Logged-in users can remove images for failed inspection questions by editing the inspection and changing the response to 'PASS'.
 
 # Bonus Features
-## 5. Google Maps API Integrations (Read)
-* Logged-in users can view the overhead satellite map and google street view when viewing addresses.
-* Addresses are validated with Google API Address Validation prior to submission to the database.
+## 5. Google API Address Validation
+* All addresses and validated/updated by the Google API Address Validator before being sent to the database.
+* Validation errors from the Google API Address Validator are displayed to the user prior to database submission.
 
-## 6. AWS Photo Upload (CRD)
+## 6. Google Maps API Integrations
+* Logged-in users can view the integrated overhead satellite map and google street view when viewing addresses.
+
+## 7. AWS Photo Upload (CRD)
 * Logged-in users can upload photos/plans for an address via AWS.
 * Logged-in users can read photos/plans for each address.
 * Logged-in users can delete photos/plans for each address.
