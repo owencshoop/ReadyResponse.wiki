@@ -23,7 +23,7 @@
 * Logged-in users can read all plans/images for addresses.
 * Logged-in users can delete plans/images for addresses.
 
-# 4. Inspection Images (CRD)
+#% 4. Inspection Images (CRD)
 * Logged-in users can create/upload images for failed inspection questions.
 * Logged-in users can view images for failed inspection questions.
 * Logged-in users can remove images for failed inspection questions by editing the inspection and changing the response to 'PASS'.
