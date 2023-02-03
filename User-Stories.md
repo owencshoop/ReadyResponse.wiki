@@ -31,16 +31,16 @@
 
 ## Addresses
 ### Create Address
-* As a logged-in user, I want to be able to create addresses for my organization.
+* As a logged-in user, I want to be able to create an address.
 
 ### Read Addresses
-* As a logged-in user, I want to be able to read all addresses that belong to my organization.
+* As a logged-in user, I want to be able to read all addresses.
 
 ### Update Address
-* As a logged-in user, I want to be able to update any address that belongs to my organization.
+* As a logged-in user, I want to be able to update the owner information of an address.
 
 ### Delete Address
-* As a logged-in user, I want to be able to delete any address that belongs to my organization.
+* As a logged-in user, I want to be able to delete an address.
 
 
 ## Inspections
@@ -51,7 +51,27 @@
 * As a logged-in user, I want to be able to read any past inspection created for an address.
 
 ### Update Inspection
-* As a logged-in user, I want to be able to update any past inspection created by me for an address.
+* As a logged-in user, I want to be able to update any past inspection for an address.
 
 ### Delete Inspection
-* As a logged-in user, I want to be able to delete any inspection that I have created.
+* As a logged-in user, I want to be able to delete an inspection.
+
+## Address Plans/Images
+### Upload Image
+* As a logged-in user, I want to be able to add an image to an address.
+
+### View Images
+* As a logged-in user, I want to be able to view any images for an address.
+
+### Delete Image
+* As a logged-in user, I want to be able to delete an image for an address.
+
+## Inspection Images
+### Upload Image
+* As a logged-in user, I want to be able to add an image to an inspection question.
+
+### View Images
+* As a logged-in user, I want to be able to view any images for an inspection.
+
+### Delete Image
+* As a logged-in user, I want to be able to delete an image for a passing inspection question..
