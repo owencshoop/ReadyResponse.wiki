@@ -36,7 +36,7 @@
 ## 6. Google Maps API Integrations
 * Logged-in users can view the integrated overhead satellite map and google street view when viewing addresses.
 
-## 7. AWS Photo Upload (CRD)
+## 7. AWS Photo Upload
 * Logged-in users can upload photos/plans for an address via AWS.
 * Logged-in users can read photos/plans for each address.
 * Logged-in users can delete photos/plans for each address.
